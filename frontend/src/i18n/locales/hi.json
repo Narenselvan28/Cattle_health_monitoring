@@ -1,0 +1,31 @@
+{
+  "common": {
+    "units_online": "इकाइयां ऑनलाइन हैं",
+    "live_intelligence": "लाइव इंटेलिजेंस सक्रिय है",
+    "refresh": "रिफ्रेश करें",
+    "expert_directive": "विशेषज्ञ निर्देश",
+    "call_clinic": "क्लिनिक को कॉल करें",
+    "last_seen": "अंतिम बार देखा गया",
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय"
+  },
+  "status": {
+    "healthy": "सामान्य",
+    "warning": "चेतावनी",
+    "critical": "गंभीर",
+    "training": "सीख रहा है",
+    "safe_baseline": "सिस्टम बेसलाइन सामान्य है"
+  },
+  "vitals": {
+    "temp": "शरीर का तापमान",
+    "hr": "हृदय गति",
+    "rum": "जुगाली",
+    "ambient": "परिवेश",
+    "anomaly": "विसंगति स्कोर"
+  },
+  "farmer": {
+    "action_required": "कार्रवाई आवश्यक है",
+    "check_cow": "गाय की तुरंत जांच करें",
+    "quarantine": "तत्काल संगरोध की सिफारिश की जाती है"
+  }
+}

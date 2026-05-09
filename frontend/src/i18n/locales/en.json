@@ -1,0 +1,31 @@
+{
+  "common": {
+    "units_online": "COWS ONLINE",
+    "live_intelligence": "Health Tracking Active",
+    "refresh": "Update List",
+    "expert_directive": "AI Suggestion",
+    "call_clinic": "CALL VET",
+    "last_seen": "Last Seen",
+    "active": "ACTIVE",
+    "inactive": "INACTIVE"
+  },
+  "status": {
+    "healthy": "Healthy",
+    "warning": "Warning",
+    "critical": "Critical",
+    "training": "Learning Pattern",
+    "safe_baseline": "Normal Patterns"
+  },
+  "vitals": {
+    "temp": "Body Temp",
+    "hr": "Heart Rate",
+    "rum": "Digestion",
+    "ambient": "Ambient",
+    "anomaly": "Unusual Level"
+  },
+  "farmer": {
+    "action_required": "Action Needed",
+    "check_cow": "Check cow immediately",
+    "quarantine": "Keep cow separate"
+  }
+}
